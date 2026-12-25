@@ -1,9 +1,9 @@
-Short:        Run classic Macintosh applications on MorphOS
+[![Support my work](https://img.shields.io/badge/PayPal-Support%20my%20work-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/rzookol)
+
 Author:       Michal Zukowski
-Uploader:     rzookol poczta onet pl
-Type:         misc/emu
+
 Requires:     MorphOS 3.x
-Architecture: ppc-morphos
+
 
 PEFPEF
 ======
