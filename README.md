@@ -83,4 +83,16 @@ Partially working
 - Warcraft 2 (graphics issues)
 
 
-Other games may also work.
+Other games may also work
+
+<img width="640" height="502" alt="obraz" src="https://github.com/user-attachments/assets/9310e914-5744-428c-98c2-eb3e970a9a19" />
+
+<img width="512" height="396" alt="obraz" src="https://github.com/user-attachments/assets/204d5b11-5792-4a59-a7da-51d30df91dba" />
+
+<img width="600" height="468" alt="obraz" src="https://github.com/user-attachments/assets/fd0a2ea2-afd0-456a-b917-93c2fd359f33" />
+
+<img width="610" height="467" alt="obraz" src="https://github.com/user-attachments/assets/f4e71b9f-b38e-4f5a-bc29-13ba742867d2" />
+
+
+
+.
