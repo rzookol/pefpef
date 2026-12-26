@@ -1,9 +1,11 @@
+
 [![Support my work](https://img.shields.io/badge/PayPal-Support%20my%20work-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/rzookol)
 
 Author:       Michal Zukowski
 
 Requires:     MorphOS 3.x
 
+<img width="1774" height="887" alt="Pistolet i roztrzaskane jabłko" src="https://github.com/user-attachments/assets/67f735e1-4c46-4bbb-a5dd-e0c0bf689148" />
 
 PEFPEF
 ======
